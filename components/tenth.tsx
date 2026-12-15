@@ -23,7 +23,7 @@ const links = [
   { href: "#card", label: "Kartunya" },
   { href: "#pricing", label: "Harga" },
 ];
-const open = () => concept("Tenth", "Belum ada akun untuk dibuka. Ubah porsinya dan lihat pembagiannya.");
+const open = () => concept("Terubuk Dev", "Belum ada akun untuk dibuka. Ubah porsinya dan lihat pembagiannya.");
 const idr = { style: "currency", currency: "IDR", maximumFractionDigits: 0 } as const;
 
 function Mark() {
@@ -76,7 +76,7 @@ function PayCard() {
         <motion.span className="paycard-sheen" style={{ background: sheen }} />
         <Rings className="paycard-rings" />
         <p className="paycard-brand">
-          <Mark /> tenth
+          <Mark /> terubuk dev
         </p>
         <span className="paycard-chip" />
         <p className="paycard-number">•••• •••• •••• 4410</p>
@@ -156,7 +156,7 @@ function Hero() {
         </div>
         <div className="hero-foot">
           <p className="hero-sub">
-            Tenth adalah kartu untuk orang yang bekerja untuk dirinya sendiri. Setiap pembayaran dibagi begitu masuk, jadi
+            Terubuk Dev adalah kartu untuk orang yang bekerja untuk dirinya sendiri. Setiap pembayaran dibagi begitu masuk, jadi
             saldo yang kamu lihat adalah saldo yang bebas kamu pakai.
           </p>
           <div className="hero-actions">
@@ -180,7 +180,7 @@ function Hero() {
 }
 
 const steps = [
-  { title: "Klien membayarmu", text: "Uangnya masuk ke akun Tenth seperti transfer biasa. Tidak perlu diberi label, tidak perlu diingat." },
+  { title: "Klien membayarmu", text: "Uangnya masuk ke akun Terubuk Dev seperti transfer biasa. Tidak perlu diberi label, tidak perlu diingat." },
   { title: "Porsi pajakmu pindah", text: "Dalam satu detik, porsi yang kamu pilih masuk ke kantong terpisah yang tidak bisa dijangkau kartu." },
   { title: "Sisanya milikmu", text: "Saldo di kartu sudah bersih dari pajak. Kalau angkanya bilang kamu mampu, berarti memang mampu." },
   { title: "Kantongnya yang bayar tagihan", text: "Saat kantor pajak menagih, uangnya sudah ada di sana. Kamu setujui pembayarannya, lalu lanjut dengan harimu." },
@@ -260,18 +260,18 @@ const stats = [
   { value: 0, suffix: "", label: "kejutan saat lapor pajak" },
 ];
 const plans = [
-  { name: "Tenth", price: "Gratis", note: "selama kamu mau", features: ["Kartu dan kantong pajak", "Pembagian otomatis tiap pembayaran", "Satu porsi untuk semua penghasilan"], featured: false },
-  { name: "Tenth Plus", price: "Rp49.000", note: "per bulan", features: ["Porsi berbeda per klien", "Struk menempel pada pembayaran", "Pengingat tenggat", "Berkas akhir tahun untuk akuntanmu"], featured: true },
+  { name: "Terubuk Dev", price: "Gratis", note: "selama kamu mau", features: ["Kartu dan kantong pajak", "Pembagian otomatis tiap pembayaran", "Satu porsi untuk semua penghasilan"], featured: false },
+  { name: "Terubuk Dev Plus", price: "Rp49.000", note: "per bulan", features: ["Porsi berbeda per klien", "Struk menempel pada pembayaran", "Pengingat tenggat", "Berkas akhir tahun untuk akuntanmu"], featured: true },
 ];
 const faq = [
-  { q: "Porsi berapa yang sebaiknya saya pilih?", a: "Tergantung domisili dan penghasilanmu, jadi tanyakan pada akuntan. Tenth mengizinkanmu mengubah porsi kapan saja, dan perubahannya berlaku mulai pembayaran berikutnya." },
-  { q: "Bisakah saya menarik uang dari kantong?", a: "Bisa, itu uangmu. Tenth meminta konfirmasi dan menunjukkan berapa yang akan kurang saat tenggat berikutnya." },
+  { q: "Porsi berapa yang sebaiknya saya pilih?", a: "Tergantung domisili dan penghasilanmu, jadi tanyakan pada akuntan. Terubuk Dev mengizinkanmu mengubah porsi kapan saja, dan perubahannya berlaku mulai pembayaran berikutnya." },
+  { q: "Bisakah saya menarik uang dari kantong?", a: "Bisa, itu uangmu. Terubuk Dev meminta konfirmasi dan menunjukkan berapa yang akan kurang saat tenggat berikutnya." },
   { q: "Penghasilan saya berubah tiap bulan. Apakah itu masalah?", a: "Tidak. Pembagiannya porsi dari tiap pembayaran, bukan jumlah tetap, jadi bulan sepi menyisihkan lebih sedikit dan bulan ramai lebih banyak." },
   { q: "Kartunya bisa dipakai di mana saja?", a: "Dalam konsep ini, ini kartu debit biasa yang jalan online, di toko, dan di dompet ponsel." },
-  { q: "Apakah Tenth bank sungguhan?", a: "Bukan. Halaman ini konsep desain. Kartu, orang, dan semua angkanya karangan, dan tidak ada yang merupakan saran keuangan." },
+  { q: "Apakah Terubuk Dev bank sungguhan?", a: "Bukan. Halaman ini konsep desain. Kartu, orang, dan semua angkanya karangan, dan tidak ada yang merupakan saran keuangan." },
 ];
 
-export default function Tenth() {
+export default function TerubukDev() {
   const [menu, setMenu] = useState(false);
   return (
     <MotionConfig reducedMotion="user">
@@ -281,7 +281,7 @@ export default function Tenth() {
       <header className="header">
         <div className="wrap header-in">
           <a href="#top" className="brand">
-            <Mark /> tenth
+            <Mark /> terubuk dev
           </a>
           <nav className="nav-links" aria-label="Utama">
             {links.map((l) => (
@@ -306,7 +306,7 @@ export default function Tenth() {
       <MobileMenu
         open={menu}
         onOpenChange={setMenu}
-        name="tenth"
+        name="Terubuk Dev"
         tagline="Belanjakan yang memang milikmu."
         links={links}
         cta="Ambil kartunya"
@@ -391,7 +391,7 @@ export default function Tenth() {
               </article>
               <article className="tile tile-deep">
                 <h3>Tenggat, tiga minggu lebih awal</h3>
-                <p>Tenth memberi tahu apa yang harus dibayar, kapan, dan apakah kantongnya cukup.</p>
+                <p>Terubuk Dev memberi tahu apa yang harus dibayar, kapan, dan apakah kantongnya cukup.</p>
                 <ul className="dates" aria-hidden="true">
                   {["15 Apr", "15 Jun", "15 Sep", "15 Jan"].map((d, i) => (
                     <li key={d} data-done={i < 2}>
@@ -403,7 +403,7 @@ export default function Tenth() {
               </article>
               <article className="tile">
                 <h3>Struk tetap menempel pada pembayarannya</h3>
-                <p>Foto di kasir. Tenth melampirkannya ke baris yang tepat, jadi catatan pengeluaran siap saat kamu butuh.</p>
+                <p>Foto di kasir. Terubuk Dev melampirkannya ke baris yang tepat, jadi catatan pengeluaran siap saat kamu butuh.</p>
               </article>
               <article className="tile">
                 <h3>Satu berkas untuk akuntanmu</h3>
@@ -470,7 +470,7 @@ export default function Tenth() {
         <div className="wrap">
           <div className="footer-top">
             <a href="#top" className="brand">
-              <Mark /> tenth
+              <Mark /> terubuk dev
             </a>
             <nav aria-label="Footer">
               {links.map((l) => (
@@ -480,7 +480,7 @@ export default function Tenth() {
               ))}
             </nav>
           </div>
-          <Credit slug="tenth" name="Tenth" note="Kartu, orang, dan angkanya karangan, dan tidak ada yang merupakan saran keuangan." />
+          <Credit slug="tenth" name="Terubuk Dev" note="Kartu, orang, dan angkanya karangan, dan tidak ada yang merupakan saran keuangan." />
         </div>
       </footer>
       <Toaster />

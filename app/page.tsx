@@ -1,5 +1,5 @@
-import Tenth from "@/components/tenth";
+import TerubukDev from "@/components/tenth";
 
 export default function Page() {
-  return <Tenth />;
+  return <TerubukDev />;
 }

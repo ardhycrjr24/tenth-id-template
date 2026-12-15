@@ -1,8 +1,6 @@
-# Tenth — template landing page (Bahasa Indonesia)
+# Anak Terubuk Dev — template landing page (Bahasa Indonesia)
 
-Kartu rekaan untuk pekerja lepas: setiap pembayaran dibagi begitu masuk, jadi porsi pajak sudah disisihkan sebelum bisa terpakai.
-
-Template ini adalah terjemahan dan lokalisasi ke Bahasa Indonesia dari [Tenth](https://github.com/ln-dev7/landing-pages/tree/master/landing-pages/tenth) (MIT, oleh [LN](https://lndev.me)), bagian dari koleksi `ln-dev7/landing-pages`.
+Template landing page untuk brand **Anak Terubuk Dev**, diterjemahkan dan dilokalisasi ke Bahasa Indonesia dari [Tenth](https://github.com/ln-dev7/landing-pages/tree/master/landing-pages/tenth) (MIT, oleh [LN](https://lndev.me)), bagian dari koleksi `ln-dev7/landing-pages`.
 
 Perubahan dari versi asli:
 - Seluruh copy, metadata, dan halaman 404 diterjemahkan ke Bahasa Indonesia

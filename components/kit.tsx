@@ -85,7 +85,7 @@ export function Credit({ slug, name, note }: { slug: string; name: string; note:
   return (
     <div className="credit">
       <p>
-        {name} adalah produk fiktif. {note}
+        {name} adalah produk rekaan. {note}
       </p>
       <p>
         Desain dan pengembangan oleh <a href={LN}>LN</a> · <a href={source(slug)}>Sumber</a> ·{" "}

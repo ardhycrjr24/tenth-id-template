@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     "freelancer",
     "pajak freelancer",
   ],
-  title: "Tenth — Belanjakan yang milikmu. Sisanya sudah disisihkan.",
+  title: "Anak Terubuk Dev — Belanjakan yang milikmu. Sisanya sudah disisihkan.",
   description:
     "Kartu rekaan untuk freelancer: setiap pembayaran dibagi saat masuk, jadi porsi pajak sudah disisihkan sebelum bisa terpakai.",
 };
