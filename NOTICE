@@ -1,0 +1,26 @@
+# NOTICE
+
+## Kode upstream
+
+Template ini adalah terjemahan dan lokalisasi (Bahasa Indonesia) dari
+template **Tenth** milik [ln-dev7/landing-pages](https://github.com/ln-dev7/landing-pages).
+Kode asli: Copyright (c) 2026 LN (https://lndev.me), berlisensi MIT.
+Per ketentuan MIT, pemberitahuan copyright asli dipertahankan di sini.
+
+## Font (tidak terikat AGPL)
+
+- Hedvig Letters Serif — SIL Open Font License 1.1 (`app/fonts/HedvigLettersSerif-OFL.txt`)
+- Reddit Sans — SIL Open Font License 1.1 (`app/fonts/RedditSans-OFL.txt`)
+
+## Dependensi pihak ketiga (masing-masing tetap berlisensi aslinya)
+
+- `lucide-react` (ISC)
+- `@number-flow/react` (MIT)
+- `motion` (MIT)
+- `next`, `react`, `tailwindcss` dsb. (MIT/Apache-2.0)
+
+## Proyek ini
+
+Terjemahan, lokalisasi, dan seluruh perubahan di atas kode upstream
+diberikan di bawah **GNU AGPL v3** — lihat [LICENSE](LICENSE).
+Copyright (C) 2026 Ardhy.

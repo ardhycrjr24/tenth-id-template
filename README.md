@@ -1,6 +1,6 @@
-# Anak Terubuk Dev — template landing page (Bahasa Indonesia)
+# Tenth ID Template
 
-Template landing page untuk brand **Anak Terubuk Dev**, diterjemahkan dan dilokalisasi ke Bahasa Indonesia dari [Tenth](https://github.com/ln-dev7/landing-pages/tree/master/landing-pages/tenth) (MIT, oleh [LN](https://lndev.me)), bagian dari koleksi `ln-dev7/landing-pages`.
+Template landing page **versi Bahasa Indonesia** dari [Tenth](https://github.com/ln-dev7/landing-pages/tree/master/landing-pages/tenth) (MIT, oleh [LN](https://lndev.me)), bagian dari koleksi `ln-dev7/landing-pages`. Brand demo di halaman: **Anak Terubuk Dev**.
 
 ![Tampilan desktop](docs/preview-desktop.png)
 
@@ -24,6 +24,8 @@ pnpm dev
 
 Buka http://localhost:3000.
 
+> **Lisensi:** terjemahan & perubahan di repo ini di bawah AGPL v3 — bebas untuk penggunaan pribadi; versi modifikasi yang di-deploy sebagai layanan wajib di-open-sourcekan (AGPL §13). Kode upstream tetap MIT, lihat [NOTICE](NOTICE).
+
 Build produksi:
 
 ```sh
@@ -45,7 +47,8 @@ Stack: Next.js · React · Tailwind CSS · shadcn/ui (Base UI) yang sudah dikust
 
 ## Kredit & lisensi
 
-- Kode: MIT (karya asli © 2026 LN, https://lndev.me) — lihat `LICENSE`
+- Terjemahan, lokalisasi, dan perubahan di repo ini: **AGPL v3** — lihat [LICENSE](LICENSE)
+- Kode upstream (Tenth): MIT, Copyright (c) 2026 LN (https://lndev.me) — atribusi dipertahankan di [NOTICE](NOTICE)
 - Font: Hedvig Letters Serif & Reddit Sans (SIL Open Font License, file lisensi ada di `app/fonts/`)
 - Ikon: Lucide (ISC). Angka animasi: [NumberFlow](https://number-flow.barvian.me) (MIT). Micro-interaction: [Motion](https://motion.dev) (MIT).
 
